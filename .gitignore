@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.*
+
+# Generated video and audio
+dub_work/
+dubbed_english.mp4
+test_video.*
+source.mp4
+*.mp3
+*.wav
+
+# Temporary downloads
+*.part
+*.ytdl
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
