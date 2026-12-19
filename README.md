@@ -61,8 +61,8 @@ Note: The `dub_work/` directory and generated MP4 are runtime outputs and are no
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd idealabs-video-dubber
+git clone https://github.com/rohitdarunkar/AI-powered-video-dubbing-system.git
+cd AI-powered-video-dubbing-system
 ```
 
 ### 2. Create a virtual environment
